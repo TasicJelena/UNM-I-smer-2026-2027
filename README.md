@@ -8,8 +8,9 @@ Ideja je da uradite zadatak sa vežbi u svesci, a nakon toga, kada ste razumeli 
 Python sveske koje prate rad na praktikumima biće postepeno postavljane, nakon obrade svake nove oblasti.
 1) Sveska Uvod_u_Python pokriva osnove Pythona koje su potrebne za ovaj kurs (približno prve dve nedelje praktikuma).
 2) Sveske UNM_Interpolacija_1.deo i UNM_Interpolacija_2.deo (tim redosledom ih gledati) pokrivaju gradivo interpolacije (uključujući inverznu interpolaciju i numeričko diferenciranje).
-3) Sveska UNM_Integracija odnosi se na kompletno gradivo numeričke integracije (uz jedan zadatak iz numerikog diferenciranja na početku sveske :) )
+3) Sveska UNM_Integracija odnosi se na kompletno gradivo numeričke integracije (uz jedan zadatak iz numerikog diferenciranja na početku sveske :) ) 
+
 Očekujte :)
-4) Svesku UNM_Nelinearne_jednacine
-5) Svesku UNM_Sistemi_linearnih_jednacina
+5) Svesku UNM_Nelinearne_jednacine
+6) Svesku UNM_Sistemi_linearnih_jednacina
 
